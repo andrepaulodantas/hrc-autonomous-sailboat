@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+
+# ROS / Catkin
+devel/
+logs/
+.catkin_workspace
+
+# IDE / Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.spl
+*.toc
+
+# Training checkpoints & TensorBoard logs (keep only the released best_model.zip files)
+*.zip
+!models/PPO/esailor_v3_hrc_A6464_C6464_17032026_15_54_32/best/best_model.zip
+!models/PPO/esailor_v5_poly_hrc_A6464_C6464_14042026_10_41_06/best/best_model.zip
+logs/
+tensorboard/
+rlberry_data/

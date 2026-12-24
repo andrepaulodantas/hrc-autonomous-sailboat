@@ -1,0 +1,7 @@
+Algorithm,Steps,WPs cleared,Final dist (m),Surge avg (m/s),Boom avg (°),|Rudder| avg (°),Motor avg,Collisions
+A*+PID,82,0,32.2,1.46,90.0,47.9,3.00,5
+HR-C v3,69,1,4.3,1.11,19.1,42.3,1.93,0
+HR-C v4 Fuzzy,55,1,4.8,1.69,10.0,52.9,3.42,0
+HR-C v5 Poly,82,0,58.3,0.52,22.9,16.4,0.29,0
+ACO+PID,82,0,52.5,0.43,5.4,51.7,1.68,4
+A*(RP)+PID,82,0,18.3,1.61,90.0,39.7,3.00,5
