@@ -35,7 +35,7 @@ Initial controlled comparison between **ACO+PID** and **PPO+APF** (the precursor
 
 ## 2. Multi-Vessel Dynamic Race Benchmark (9 Archived Runs)
 
-The nine archived multi-vessel race runs included in `esailor/OFICIAL/TAAS/runs/` (`20260422_*`, `20260425_*`, and `20260506_*`) evaluate classical planners against the three **HR-C** variants (**Implicit HR-C / v3**, **Fuzzy HR-C / v4**, and **Polynomial HR-C / v5**) under 5-knot tailwind with 8 static obstacles and 6 dynamic vessels.
+The nine archived multi-vessel race runs included in `data/race_runs/` (`20260422_*`, `20260425_*`, and `20260506_*`) evaluate classical planners against the three **HR-C** variants (**Implicit HR-C / v3**, **Fuzzy HR-C / v4**, and **Polynomial HR-C / v5**) under 5-knot tailwind with 8 static obstacles and 6 dynamic vessels.
 
 Aggregated means across the 9 included `race_summary.csv` files:
 

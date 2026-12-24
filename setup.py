@@ -11,8 +11,7 @@ setup(
     author_email="andrepda@id.uff.br",
     url="https://github.com/andrepaulodantas/hrc-autonomous-sailboat",
     license="Apache-2.0",
-    package_dir={"": "esailor"},
-    packages=find_packages(where="esailor", include=["esailor_gym", "esailor_gym.*"]),
+    packages=find_packages(include=["esailor_gym", "esailor_gym.*"]),
     python_requires=">=3.7",
     install_requires=[
         "numpy",

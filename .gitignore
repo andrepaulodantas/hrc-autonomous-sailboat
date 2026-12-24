@@ -32,8 +32,11 @@ logs/
 
 # Training checkpoints & TensorBoard logs (keep only the released best_model.zip files)
 *.zip
-!models/PPO/esailor_v3_hrc_A6464_C6464_17032026_15_54_32/best/best_model.zip
-!models/PPO/esailor_v5_poly_hrc_A6464_C6464_14042026_10_41_06/best/best_model.zip
+!models/hrc_implicit_v3/best_model.zip
+!models/hrc_polynomial_v5/best_model.zip
+
+# Runtime outputs of controllers, benchmarks and analysis scripts
+results/
 logs/
 tensorboard/
 rlberry_data/
